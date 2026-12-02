@@ -10,7 +10,7 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 
 export default function SiteChrome({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
-  if (pathname.startsWith("/hub") || pathname.startsWith("/desk")) return <>{children}</>;
+  if (["/hub", "/desk", "/website-form"].some((path) => pathname.startsWith(path))) return <>{children}</>;
 
   return (
     <MotionProvider>

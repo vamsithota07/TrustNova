@@ -82,6 +82,15 @@ const nextConfig = {
           { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
         ],
       },
+      // The private client form: never stored by shared caches, never in search results, and its link is never passed on.
+      {
+        source: "/website-form/:path*",
+        headers: [
+          { key: "Cache-Control", value: "private, no-store" },
+          { key: "X-Robots-Tag", value: "noindex, nofollow, noarchive" },
+          { key: "Referrer-Policy", value: "same-origin" },
+        ],
+      },
       {
         source: "/mockups/:path*",
         headers: [

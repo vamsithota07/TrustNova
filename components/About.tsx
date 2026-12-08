@@ -11,7 +11,7 @@ const FOUNDER: { name: string; role: string; photo: string; line: string } | nul
   name: "Vamsi Thota",
   role: "Founder, TrustNova",
   photo: "/avatar.png",
-  line: "Message me directly on WhatsApp: +91 95022 24444",
+  line: "Message me directly on WhatsApp: +91 97031 12234",
 };
 
 const clients = [

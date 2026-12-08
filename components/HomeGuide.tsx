@@ -28,7 +28,7 @@ export const HOME_FAQS = [
   { q: "Do I own the logo, files and website code?", a: "Yes. You own 100% of everything we create: every logo file, the brand assets and the website code. Your domain and hosting are bought in your name, so they stay yours." },
   { q: "How many revisions do I get?", a: "Unlimited. We keep refining until you are happy with the result." },
   { q: "Do you only work with businesses in India?", a: "No. We are based in Hyderabad, India, and work with businesses anywhere in the world. Most of the work happens over calls and WhatsApp, so location is never a problem." },
-  { q: "What do I need to get started?", a: "Just a few minutes to tell us about your business. Message us on WhatsApp at +91 95022 24444 or use the contact page, and we will set up a free consultation." },
+  { q: "What do I need to get started?", a: "Just a few minutes to tell us about your business. Message us on WhatsApp at +91 97031 12234 or use the contact page, and we will set up a free consultation." },
 ];
 
 export default function HomeGuide() {

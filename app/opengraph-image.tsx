@@ -36,7 +36,7 @@ export default async function Image() {
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", background: TERRA, color: "#FFFFFF",
                       padding: "22px 72px", fontSize: 26, fontWeight: 700 }}>
           <span>trustnova.in</span>
-          <span>Free demo · WhatsApp +91 95022 24444</span>
+          <span>Free demo · WhatsApp +91 97031 12234</span>
         </div>
       </div>
     ),

@@ -80,7 +80,7 @@ export const pageSEO = {
   contact: {
     title: "Contact TrustNova - Start Your Brand or Website Project",
     description:
-      "Start your logo, brand or website project with TrustNova. WhatsApp +91 95022 24444 or email info@trustnova.in. Based in Hyderabad, working worldwide.",
+      "Start your logo, brand or website project with TrustNova. WhatsApp +91 97031 12234 or email info@trustnova.in. Based in Hyderabad, working worldwide.",
     path: "/contact",
   },
   terms: {

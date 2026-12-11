@@ -41,7 +41,7 @@ export const pageSEO = {
     path: "/",
   },
   services: {
-    title: "Our Services - Branding, Websites & Digital Marketing | TrustNova",
+    title: "Services: Logo, Brand, Website & Marketing | TrustNova",
     description:
       "Logo and brand identity design, websites, SEO, Google Business Profile, social media and ads for small businesses. Based in Hyderabad, working worldwide.",
     keywords: [
@@ -55,9 +55,9 @@ export const pageSEO = {
     path: "/services",
   },
   industries: {
-    title: "Website Designs for 20+ Industries | TrustNova",
+    title: "Website Designs for 20 Industries | TrustNova",
     description:
-      "See what TrustNova builds for jewellery shops, restaurants, clinics, gyms, law firms, real estate, coaching centres and 14 more industries, for clients worldwide.",
+      "Concept websites TrustNova designed for 20 trades: jewellery shops, restaurants, clinics, gyms, law firms, real estate, coaching centres and more.",
     keywords: [
       "website design for small business india",
       "web design for restaurants hyderabad",
@@ -68,11 +68,11 @@ export const pageSEO = {
   recommend: {
     title: "Find Your Perfect Package - Website & Brand Design | TrustNova",
     description:
-      "Answer 3 quick questions and find the right TrustNova package for your business stage and budget.",
+      "Answer two quick questions and see which TrustNova package fits your business: logo, website, brand and website, support or marketing.",
     path: "/recommend",
   },
   about: {
-    title: "About TrustNova - Brand & Creative Studio",
+    title: "About TrustNova | Brand, Web & Marketing Studio",
     description:
       "TrustNova is a brand, website and digital marketing studio founded by Vamsi Thota in Hyderabad. You work directly with the person designing your work.",
     path: "/about",
@@ -97,7 +97,7 @@ export const pageSEO = {
   portfolio: {
     title: "Portfolio - Brands & Websites We've Built | TrustNova",
     description:
-      "See TrustNova's portfolio of brand identity, websites, and digital marketing work for businesses in India and abroad.",
+      "Real client work by TrustNova: brand identity, websites, and Amazon, Flipkart and Shopify stores, plus 20 concept websites for different trades.",
     keywords: [
       "web design portfolio hyderabad",
       "logo design portfolio india",
@@ -141,7 +141,7 @@ export const portfolioMetadata: Metadata = {
     absolute: "Portfolio - Brands & Websites We've Built | TrustNova",
   },
   description:
-    "See TrustNova's portfolio of brand identity, websites, and digital marketing work for businesses in India and abroad.",
+    "Real client work by TrustNova: brand identity, websites, and Amazon, Flipkart and Shopify stores, plus 20 concept websites for different trades.",
   keywords:
     "web design portfolio hyderabad, logo design portfolio india, brand identity portfolio, website design samples india",
   alternates: {
@@ -150,7 +150,7 @@ export const portfolioMetadata: Metadata = {
   openGraph: {
     title: "Portfolio - Brands & Websites We've Built | TrustNova",
     description:
-      "See TrustNova's portfolio of brand identity, websites, and digital marketing work for businesses in India and abroad.",
+      "Real client work by TrustNova: brand identity, websites, and Amazon, Flipkart and Shopify stores, plus 20 concept websites for different trades.",
     url: `${SITE_URL}/portfolio`,
     siteName: SITE_NAME,
     locale: "en_IN",
@@ -161,7 +161,7 @@ export const portfolioMetadata: Metadata = {
     card: "summary_large_image",
     site: TWITTER_HANDLE,
     title: "Portfolio | TrustNova",
-    description: "Brand identity, websites, and digital marketing work for businesses in India and abroad.",
+    description: "Real client work by TrustNova: brand identity, websites, and Amazon, Flipkart and Shopify stores, plus 20 concept websites for different trades.",
     images: [PORTFOLIO_OG_IMAGE.url],
   },
 };

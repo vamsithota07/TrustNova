@@ -41,7 +41,7 @@ export default function PortfolioShowcase() {
 
             <div className="pf-intro sv-in relative z-20" style={{ animationDelay: ".35s" }}>
               <p className="pf-hello">Hello, I&apos;m</p>
-              <h1 className="font-display text-[clamp(2.6rem,6vw,5.2rem)] font-bold uppercase leading-[0.9] tracking-[-0.04em] text-[#F8F5F1]">Vamsi<br />Thota</h1>
+              <h1 className="font-display text-[clamp(2.6rem,6vw,5.2rem)] font-bold uppercase leading-[0.9] tracking-[-0.04em] text-[#F8F5F1]"><span className="sr-only">TrustNova portfolio by </span>Vamsi<br />Thota</h1>
               <p className="mt-4 text-sm font-bold uppercase tracking-[0.14em] text-[#E08A62]">Founder, TrustNova</p>
               <p className="mt-4 max-w-[300px] text-[15px] leading-relaxed text-[#CFC4BA]">
                 I design logos, brands and websites, and run the marketing that brings customers to them. You work with me directly, from the first sketch to launch day.

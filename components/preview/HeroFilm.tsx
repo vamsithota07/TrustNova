@@ -442,6 +442,7 @@ export default function HeroFilm() {
       className="relative w-full"
       style={{ height: "400vh", background: "#0E0C0B" }}
     >
+      <h1 className="sr-only">TrustNova: brand, website and digital marketing studio</h1>
       <div className="sticky top-0 h-[100svh] w-full overflow-hidden">
         <div ref={tiltRef} className="absolute inset-0" style={{ willChange: "transform" }}>
         <div className="pv-drift absolute inset-0">

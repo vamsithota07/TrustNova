@@ -57,7 +57,7 @@ export default function IndustriesShowcase() {
               <div className="in-stack">
                 {STACK.map((s, i) => (
                   <div key={s} className="in-card" style={{ ["--i" as string]: i }}>
-                    <Image src={`/industries/${s}.webp`} alt="" width={960} height={600} priority={i === STACK.length - 1} className="h-auto w-full" />
+                    <Image src={`/industries/${s}.webp`} alt={i === STACK.length - 1 ? `Concept website design for a ${s.replace("-", " ")} business` : ""} width={960} height={600} priority={i === STACK.length - 1} className="h-auto w-full" />
                   </div>
                 ))}
               </div>

@@ -89,7 +89,7 @@ export default function RecommendShowcase() {
               <span className="h-1.5 w-1.5 rounded-full bg-[#E08A62]" /> Find my package &nbsp;·&nbsp; Step {step} of 3
             </p>
             <h1 key={step} className="rc-h1 sv-in mt-6">
-              {heads[step][0]}<br /><span className="text-[#E08A62]">{heads[step][1]}</span>
+              <span className="sr-only">Find my package: </span>{heads[step][0]}<br /><span className="text-[#E08A62]">{heads[step][1]}</span>
             </h1>
           </div>
           <div className="lg:pb-3">

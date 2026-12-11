@@ -251,12 +251,16 @@ export default function HeroFilm() {
 
     const flight = () => {
       const box = flyRef.current, p = progressRef.current;
-      const t = clamp((p - 0.93) / 0.064);   // lands just before the end, so the real logo always takes over
+      const ph = window.innerWidth < 768;
+      // lands just before the end, so the real logo always takes over (earlier on phones, where flick scrolling overshoots)
+      const t = ph ? clamp((p - 0.9) / 0.07) : clamp((p - 0.93) / 0.064);
       const flying = t > 0 && t < 1;
       document.documentElement.toggleAttribute("data-logo-flying", flying);
       document.documentElement.toggleAttribute("data-logo-landed", t >= 1);
       // the film darkens as the emblem leaves it, and stays a little darker once it has gone
-      if (dimRef.current) dimRef.current.style.opacity = String(t <= 0 ? 0 : t >= 1 ? 0.4 : Math.min(0.72, t * 3) * (1 - t) + 0.4 * t);
+      // on phones the emblem fills the screen, so the film must darken further or the original shows under the flying copy
+      const peak = ph ? 0.93 : 0.72, rest = ph ? 0.66 : 0.4;
+      if (dimRef.current) dimRef.current.style.opacity = String(t <= 0 ? 0 : t >= 1 ? rest : Math.min(peak, t * (ph ? 6 : 3)) * (1 - t) + rest * t);
       if (!box) return;
       if (!flying) { box.style.opacity = "0"; if (t <= 0) found = null; return; }
       const em = findEmblem(), nav = document.querySelector<HTMLElement>("header img"), c = canvasRef.current;
@@ -266,7 +270,9 @@ export default function HeroFilm() {
       const sx = cr.left + em.x * k, sy = cr.top + em.y * k, sw = em.w * k, sh = em.h * k;
       const r = nav.getBoundingClientRect(), e = ease(t);
       const x = sx + (r.left - sx) * e, y = sy + (r.top - sy) * e;
-      const w = sw + (r.width - sw) * e, h = sh + (r.height - sh) * e;
+      // on phones the emblem fills the screen: it shrinks fast as it lifts, so a huge copy never hangs half off the screen
+      const es = ph ? Math.sqrt(e) : e;
+      const w = sw + (r.width - sw) * es, h = sh + (r.height - sh) * es;
       box.style.opacity = "1";
       const lift = 1 + 0.14 * Math.sin(Math.min(1, t / 0.3) * Math.PI / 2) * (1 - e);   // it rises and swells before it flies
       box.style.transform = `translate3d(${x}px, ${y - (1 - e) * Math.min(1, t / 0.3) * 18}px, 0) scale(${lift})`;

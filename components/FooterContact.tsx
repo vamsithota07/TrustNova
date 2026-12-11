@@ -84,7 +84,7 @@ export default function FooterContact() {
         </div>
       ) : (
         <form onSubmit={handleNewsletter} className="w-full max-w-sm mx-auto md:mx-0">
-          <div className="flex overflow-hidden rounded-lg border border-brand-rule bg-white transition-colors focus-within:border-accent-warm/50">
+          <div className="flex overflow-hidden rounded-lg border border-brand-rule bg-brand-card transition-colors focus-within:border-accent-warm/50">
             <input
               type="email"
               value={email}

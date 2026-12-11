@@ -127,7 +127,7 @@ export default function BrandStory() {
   // the opening title card
   const titleCard = (
     <div className="max-w-[760px]">
-      <p className="hero-rise inline-flex items-center gap-2.5 rounded-full border border-brand-rule bg-white/70 py-1.5 pl-2.5 pr-4 text-[11px] md:text-xs font-semibold uppercase tracking-[0.16em] text-brand-silver backdrop-blur-sm" style={{ animationDelay: "0.05s" }}>
+      <p className="hero-rise inline-flex items-center gap-2.5 rounded-full border border-brand-rule bg-brand-card/70 py-1.5 pl-2.5 pr-4 text-[11px] md:text-xs font-semibold uppercase tracking-[0.16em] text-brand-silver backdrop-blur-sm" style={{ animationDelay: "0.05s" }}>
         <span className="relative flex h-2 w-2"><span className="absolute inline-flex h-full w-full animate-ping rounded-full opacity-60" style={{ background: TERRA }} /><span className="relative inline-flex h-2 w-2 rounded-full" style={{ background: TERRA }} /></span>
         <span className="md:hidden">Design studio · Worldwide</span><span className="hidden md:inline">Brand, web &amp; growth studio · Worldwide</span>
       </p>
@@ -153,7 +153,7 @@ export default function BrandStory() {
         <Link href="/contact" className="group inline-flex min-h-[50px] items-center gap-2 rounded-full px-6 md:px-7 text-sm md:text-base font-semibold text-white shadow-[0_10px_30px_-10px_rgba(34,29,26,0.6)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_16px_36px_-12px_rgba(181,72,42,0.55)]" style={{ background: "#221D1A" }}>
           Book a free call <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
         </Link>
-        <a href={WHATSAPP_URL} target="_blank" rel="noopener" className="inline-flex min-h-[50px] items-center gap-2 rounded-full border border-brand-rule bg-white/80 px-5 md:px-6 text-sm md:text-base font-semibold text-brand-white backdrop-blur-sm transition-colors hover:border-[#B5482A66]">
+        <a href={WHATSAPP_URL} target="_blank" rel="noopener" className="inline-flex min-h-[50px] items-center gap-2 rounded-full border border-brand-rule bg-brand-card/80 px-5 md:px-6 text-sm md:text-base font-semibold text-brand-white backdrop-blur-sm transition-colors hover:border-[#B5482A66]">
           <MessageCircle className="h-4 w-4" style={{ color: TERRA }} /> <span className="sm:hidden">WhatsApp</span><span className="hidden sm:inline">Chat on WhatsApp</span>
         </a>
       </div>
@@ -173,10 +173,10 @@ export default function BrandStory() {
 
   const buttons = (
     <div className="mt-6 flex flex-wrap gap-3">
-      <Link href="/contact" className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-transform hover:-translate-y-0.5" style={{ color: "#fff", background: "#221D1A" }}>
+      <Link href="/contact" className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-transform hover:-translate-y-0.5" style={{ color: "#171412", background: "#F8F5F1" }}>
         Book a free call <ArrowRight className="h-4 w-4" />
       </Link>
-      <Link href="/portfolio" className="inline-flex items-center rounded-full border border-brand-rule bg-white/80 px-6 py-3 text-sm font-semibold text-brand-white">
+      <Link href="/portfolio" className="inline-flex items-center rounded-full border border-brand-rule bg-brand-card/80 px-6 py-3 text-sm font-semibold text-brand-white">
         See our work
       </Link>
     </div>
@@ -248,7 +248,7 @@ export default function BrandStory() {
                     {c.chips.map((k, j) => {
                       const q = clamp((p - start - 0.015 - j * 0.008) / 0.02);
                       return (
-                        <li key={k} className="rounded-full border border-brand-rule bg-white/80 px-3 py-1.5 text-xs md:text-sm font-semibold text-brand-white"
+                        <li key={k} className="rounded-full border border-brand-rule bg-brand-card/80 px-3 py-1.5 text-xs md:text-sm font-semibold text-brand-white"
                           style={{ opacity: q, transform: `translateY(${(1 - q) * 10}px)` }}>{k}</li>
                       );
                     })}

@@ -88,8 +88,8 @@ export default function Navbar() {
   const linkClass = (active: boolean) =>
     `px-3 xl:px-4 py-2 text-[12px] xl:text-[13px] font-medium rounded-pill transition-all duration-300 whitespace-nowrap ${
       active
-        ? "text-brand-white bg-brand-dark"
-        : "text-brand-silver hover:text-brand-white hover:bg-brand-dark/60"
+        ? "text-white bg-white/10"
+        : "text-brand-silver hover:text-brand-white hover:bg-white/5"
     }`;
 
   return (
@@ -181,8 +181,8 @@ export default function Navbar() {
                         onClick={closeDrawer}
                         className={`flex items-center min-h-[52px] px-4 text-base font-medium rounded-2xl transition-colors ${
                           active
-                            ? "bg-brand-dark text-brand-white"
-                            : "text-brand-silver hover:bg-brand-dark/60 hover:text-brand-white"
+                            ? "bg-white/10 text-white"
+                            : "text-brand-silver hover:bg-white/5 hover:text-brand-white"
                         }`}
                       >
                         {link.label}

@@ -8,12 +8,14 @@ type RevealStaggerProps = {
   children: ReactNode;
   className?: string;
   stagger?: number;
+  y?: number;
 };
 
 export default function RevealStagger({
   children,
   className = "",
   stagger = 0.1,
+  y = 40,
 }: RevealStaggerProps) {
   const ref = useRef<HTMLDivElement>(null);
 
@@ -30,7 +32,7 @@ export default function RevealStagger({
       return;
     }
 
-    gsap.set(items, { opacity: 0, y: 40 });
+    gsap.set(items, { opacity: 0, y });
 
     const tween = gsap.to(items, { opacity: 1, y: 0, duration: 0.9, stagger, ease: "power3.out", paused: true });
     const stop = revealWhenVisible(root, () => tween.play(), "-15%");
@@ -39,7 +41,7 @@ export default function RevealStagger({
       stop();
       tween.kill();
     };
-  }, [stagger]);
+  }, [stagger, y]);
 
   return (
     <div ref={ref} className={className}>

@@ -20,7 +20,7 @@ export default function Logo({
   const content = (
     <span className={className}>
       <Image
-        src={tight ? "/logo-ink-tight.png" : "/logo-ink.png"}
+        src={tight ? "/logo-tight.png" : "/logo.png"}
         alt="TrustNova - brand, website and digital marketing studio"
         width={tight ? 738 : 280}
         height={tight ? 608 : 120}

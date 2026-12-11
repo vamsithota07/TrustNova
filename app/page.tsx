@@ -1,29 +1,23 @@
 import type { Metadata } from "next";
-import TrustBar from "@/components/TrustBar";
-import RecentWork from "@/components/RecentWork";
-import BrandStory from "@/components/BrandStory";
-import HomeGuide from "@/components/HomeGuide";
-import Testimonials from "@/components/Testimonials";
-import SectionSeparator from "@/components/SectionSeparator";
 import JsonLd from "@/components/JsonLd";
+import HeroFilm from "@/components/preview/HeroFilm";
+import PreviewContent from "@/components/preview/PreviewContent";
+import Footer from "@/components/Footer";
 import { createPageMetadata, pageSEO, websiteSchema } from "@/lib/seo";
+import "@/components/preview/preview.css";
 
 export const metadata: Metadata = createPageMetadata(pageSEO.home);
 
+/* The scroll film homepage (approved Dec 2026). The old homepage is saved in D:/Trustnova/site-hero/before-dark/page.home-old.tsx */
 export default function Home() {
   return (
-    <>
+    <div className="preview-page">
       <JsonLd data={websiteSchema()} />
-      <main className="w-full overflow-x-clip">
-        <BrandStory />
-        <SectionSeparator />
-        <TrustBar />
-        <SectionSeparator />
-        <RecentWork />
-        <Testimonials />
-        <SectionSeparator />
-        <HomeGuide />
+      <main>
+        <HeroFilm />
+        <PreviewContent />
       </main>
-    </>
+      <Footer />
+    </div>
   );
 }

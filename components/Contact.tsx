@@ -79,7 +79,7 @@ const contactCards = [
 ];
 
 const inputClass =
-  "w-full min-w-0 rounded-lg border border-brand-rule bg-white px-4 py-3 text-[15px] text-brand-white placeholder:text-brand-dim/70 transition-colors focus:border-brand-blue focus:outline-none focus:ring-2 focus:ring-brand-blue/20";
+  "w-full min-w-0 rounded-lg border border-brand-rule bg-brand-card px-4 py-3 text-[15px] text-brand-white placeholder:text-brand-dim/70 transition-colors focus:border-brand-blue focus:outline-none focus:ring-2 focus:ring-brand-blue/20";
 
 const labelClass = "mb-1.5 block text-sm font-semibold text-brand-white";
 

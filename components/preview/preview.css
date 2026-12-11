@@ -1,0 +1,168 @@
+/* Dark premium theme for /preview only. Does not affect the live site. */
+
+.preview-page {
+  --pv-bg: #0e0c0b;
+  --pv-surface: #171412;
+  --pv-text: #f8f5f1;
+  --pv-muted: #cfc4ba;
+  --pv-accent: #b5482a;
+  --pv-glow: #d07a5a;
+  --pv-border: rgba(248, 245, 241, 0.08);
+  --pv-max: 1400px;
+  --pv-pad: clamp(1.25rem, 4vw, 4rem);
+
+  background: var(--pv-bg);
+  color: var(--pv-muted);
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: clip;
+}
+
+.preview-page ::selection {
+  background: var(--pv-accent);
+  color: #fff;
+}
+
+.preview-wrap {
+  width: 100%;
+  max-width: var(--pv-max);
+  margin-inline: auto;
+  padding-inline: var(--pv-pad);
+  min-width: 0;
+}
+
+.preview-heading {
+  font-family: var(--font-syne), var(--font-space-grotesk), system-ui, sans-serif;
+  font-weight: 700;
+  color: var(--pv-text);
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+.preview-eyebrow {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--pv-glow);
+}
+
+.preview-body {
+  color: var(--pv-muted);
+  line-height: 1.75;
+}
+
+.preview-section {
+  position: relative;
+  width: 100%;
+  padding-block: clamp(3.5rem, 6.5vw, 5.75rem);   /* tighter: no half-screen gaps between sections */
+}
+
+.preview-section-glow::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 4rem;
+  width: min(420px, 60vw);
+  height: 180px;
+  transform: translateX(-50%);
+  background: radial-gradient(ellipse at center, rgba(181, 72, 42, 0.22) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.preview-surface {
+  background: var(--pv-surface);
+  border: 1px solid var(--pv-border);
+}
+
+.preview-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 52px;
+  padding: 0.85rem 1.75rem;
+  background: var(--pv-accent);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: 999px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.preview-btn-primary:hover {
+  background: var(--pv-glow);
+  transform: translateY(-1px);
+}
+
+.preview-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 52px;
+  padding: 0.85rem 1.75rem;
+  border: 1px solid rgba(248, 245, 241, 0.28);
+  color: var(--pv-text);
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: 999px;
+  background: transparent;
+  transition: border-color 0.3s ease, background 0.3s ease, transform 0.3s ease;
+}
+
+.preview-btn-secondary:hover {
+  border-color: rgba(248, 245, 241, 0.5);
+  background: rgba(248, 245, 241, 0.04);
+  transform: translateY(-1px);
+}
+
+/* hero film: life after the emblem settles */
+.pv-glow { position:absolute; left:66%; top:46%; width:46vw; height:46vw; transform:translate(-50%,-50%); pointer-events:none;
+  background:radial-gradient(circle, rgba(232,140,80,.30) 0%, rgba(181,72,42,.12) 38%, transparent 68%);
+  mix-blend-mode:screen; animation:pv-breathe 5s ease-in-out infinite; }
+@keyframes pv-breathe { 0%,100% { scale:.92; filter:brightness(.85); } 50% { scale:1.06; filter:brightness(1.15); } }
+.pv-embers { position:absolute; inset:0; pointer-events:none; overflow:hidden; }
+.pv-embers span { position:absolute; bottom:-10px; width:3px; height:3px; border-radius:50%; background:#F2A36B;
+  box-shadow:0 0 8px 2px rgba(242,163,107,.7); animation:pv-rise linear infinite; }
+@keyframes pv-rise { 0% { transform:translate(0,0); opacity:0; } 15% { opacity:.9; } 100% { transform:translate(30px,-90vh); opacity:0; } }
+.pv-chip { list-style:none; padding:7px 14px; border-radius:999px; font-size:13px; font-weight:600; color:#F8F5F1;
+  border:1px solid rgba(248,245,241,.22); background:rgba(248,245,241,.06); backdrop-filter:blur(6px); }
+.pv-chapter { position:absolute; left:clamp(24px,6vw,96px); bottom:28px; align-items:center; gap:12px;
+  font-size:12px; font-weight:700; letter-spacing:.2em; color:rgba(248,245,241,.45); }
+.pv-bar { position:relative; width:2px; height:36px; background:rgba(248,245,241,.15); overflow:hidden; }
+.pv-bar span { position:absolute; inset:0; background:#B5482A; transform-origin:top; }
+@media (max-width:767px) { .pv-glow { left:70%; top:40%; width:90vw; height:90vw; } }
+@media (prefers-reduced-motion: reduce) { .pv-glow, .pv-embers span { animation:none; } }
+
+/* the camera always drifts a little, so the film never looks frozen */
+.pv-drift { animation:pv-drift 9s ease-in-out infinite alternate; transform-origin:66% 48%; }
+@keyframes pv-drift { 0% { transform:scale(1) translate(0,0) rotate(0deg); } 100% { transform:scale(1.045) translate(-0.8%,-0.6%) rotate(-0.35deg); } }
+.pv-push { transform-origin:66% 48%; }
+@media (max-width:767px) { .pv-drift, .pv-push { transform-origin:50% 40%; } .pv-glow { left:50%; } }
+@media (prefers-reduced-motion: reduce) { .pv-drift { animation:none; } }
+
+/* the emblem's flight into the corner logo */
+.pv-fly { position:absolute; left:0; top:0; opacity:0; pointer-events:none; z-index:60; overflow:visible; filter:drop-shadow(0 0 18px rgba(242,163,107,.55)); will-change:transform,width,height; }
+/* the corner logo only exists once the emblem has landed there */
+html[data-film] header img { opacity:0; transition:opacity .25s ease; }
+html[data-film][data-logo-landed] header img { opacity:1; }
+html[data-film][data-logo-flying] header img { opacity:0 !important; }
+.pv-fly { transform-origin:50% 50%; }
+.pv-fly canvas { filter:drop-shadow(0 0 22px rgba(242,163,107,.75)) brightness(1.12); }
+
+/* section headings arrive word by word */
+.pv-word { display:inline-block; opacity:0; transform:translateY(.55em) rotate(3deg); filter:blur(8px); transform-origin:left bottom;
+  transition:opacity .7s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1), filter .7s ease; }
+.pv-words.is-in .pv-word { opacity:1; transform:none; filter:none; }
+
+/* work cards: lift with a warm glow, the screenshot slowly drifts */
+.pv-work { transition:transform .5s cubic-bezier(.2,.7,.2,1), box-shadow .5s ease, border-color .5s ease; will-change:transform; }
+.pv-work:hover { transform:translateY(-8px); box-shadow:0 24px 60px -20px rgba(208,122,90,.45); border-color:rgba(208,122,90,.35); }
+.pv-work-img { transition:transform 1.4s cubic-bezier(.2,.7,.2,1), object-position 6s ease; }
+.pv-work:hover .pv-work-img { transform:scale(1.06); object-position:center 70%; }
+@media (prefers-reduced-motion: reduce) { .pv-word { opacity:1; transform:none; filter:none; transition:none; } .pv-work, .pv-work-img { transition:none; } }
+
+/* the footer is dark site-wide now (brand palette), no overrides needed here */

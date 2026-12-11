@@ -116,7 +116,7 @@ export default function Footer() {
           src="/logo_icon.png"
           alt=""
           fill
-          className="object-contain object-bottom-right opacity-[0.055] invert"
+          className="object-contain object-bottom-right opacity-[0.14]"
         />
       </div>
     </footer>

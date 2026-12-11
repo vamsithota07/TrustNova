@@ -1,0 +1,53 @@
+/* Industries page (dark theme). Uses the shared sv- and ab- helpers too. */
+.in-outline { color: transparent; -webkit-text-stroke: 1.5px #E08A62; }
+
+/* hero rig: a stack of concept sites held up by cables */
+.in-rig { position: relative; aspect-ratio: 600 / 560; width: 100%; max-width: 640px; margin-left: auto; }
+.in-cables { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; z-index: 0; }
+.in-cables path { fill: none; stroke: #D2643E; stroke-width: 5; stroke-linecap: round; stroke-dasharray: 2 9;
+  filter: drop-shadow(0 6px 10px rgba(181,72,42,.45)); animation: in-pull 2.4s linear infinite; }
+.in-cables path:nth-child(odd) { stroke: #B5482A; animation-duration: 3.1s; }
+@keyframes in-pull { to { stroke-dashoffset: -22; } }
+.in-stack { position: absolute; inset: 20% 14% 18%; perspective: 1400px; z-index: 1; }
+.in-card { position: absolute; inset: 0; border-radius: 12px; overflow: hidden; border: 1px solid rgba(248,245,241,.14);
+  box-shadow: 0 30px 60px -20px rgba(0,0,0,.85); background: #171412;
+  transform: rotateX(18deg) rotateY(-24deg) rotateZ(6deg) translate3d(calc(var(--i) * -16px), calc(var(--i) * -20px), calc(var(--i) * 34px));
+  animation: in-hover 8s ease-in-out infinite; animation-delay: calc(var(--i) * -.6s); }
+.in-card img { filter: saturate(.85) brightness(calc(.55 + var(--i) * .11)); }
+@keyframes in-hover { 50% { translate: 0 -10px; } }
+
+/* blueprint band */
+.in-band { border-radius: 28px; border: 1px solid rgba(248,245,241,.08); background: #141110; }
+.in-blueprint { background-image: linear-gradient(rgba(224,138,98,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(224,138,98,.08) 1px, transparent 1px); background-size: 32px 32px; }
+.in-callout { position: absolute; display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px 7px 8px; border-radius: 999px;
+  background: rgba(14,12,11,.82); border: 1px solid rgba(224,138,98,.45); backdrop-filter: blur(8px); font-size: 12px; font-weight: 600; color: #F8F5F1;
+  animation: in-blip 3.6s ease-in-out infinite; }
+.in-callout i { width: 9px; height: 9px; border-radius: 50%; background: #D2643E; box-shadow: 0 0 0 4px rgba(210,100,62,.25); }
+@keyframes in-blip { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@media (max-width: 640px) { .in-callout { font-size: 10.5px; padding: 5px 9px 5px 6px; } }
+
+/* explorer */
+.in-index { scrollbar-width: thin; scrollbar-color: #2A2420 transparent; }
+.in-pick { color: #CFC4BA; border: 1px solid rgba(248,245,241,.1); transition: background .3s, color .3s, border-color .3s; }
+@media (min-width: 1024px) { .in-pick { border-color: transparent; } }
+.in-pick:hover { color: #F8F5F1; background: rgba(255,255,255,.04); }
+.in-pick-on, .in-pick-on:hover { color: #171412; background: #F8F5F1; border-color: #F8F5F1; }
+.in-screen { border-radius: 16px; overflow: hidden; border: 1px solid rgba(248,245,241,.12); background: #171412; box-shadow: 0 40px 80px -30px rgba(181,72,42,.35); }
+.in-cell { border-radius: 18px; border: 1px solid rgba(248,245,241,.1); padding: 1.25rem; background: rgba(255,255,255,.02); }
+.in-cell-k { font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #9C9189; }
+.in-cell-hot { background: #E08A62; border-color: #E08A62; }
+.in-swap { animation: in-swap .55s cubic-bezier(.2,.7,.2,1) both; }
+.in-swap-img { animation: in-img .7s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes in-swap { from { opacity: 0; transform: translateY(10px); } }
+@keyframes in-img { from { opacity: 0; transform: scale(1.04); } }
+
+/* closing slab */
+.in-slab { border-radius: 28px; background: linear-gradient(135deg, #E08A62, #D2643E 60%, #B5482A); clip-path: polygon(0 0, 100% 0, 100% 82%, 92% 100%, 0 100%); }
+.in-btn-dark { min-height: 48px; padding: 0 1.6rem; border-radius: 999px; background: #171412; color: #F8F5F1; font-weight: 700; font-size: 14px; transition: transform .4s; }
+.in-btn-dark:hover { transform: translateY(-2px); }
+.in-slab-stack { position: absolute; inset: 16% -8% 10% 6%; perspective: 1200px; }
+.in-slab-card { position: absolute; inset: 0; border-radius: 12px; overflow: hidden; box-shadow: 0 30px 50px -20px rgba(40,15,5,.6);
+  transform: rotateY(-18deg) rotateZ(-4deg) translate3d(calc(var(--i) * 40px), calc(var(--i) * 30px), calc(var(--i) * 20px)); }
+
+@media (prefers-reduced-motion: reduce) { .in-cables path, .in-card, .in-callout, .in-swap, .in-swap-img { animation: none; } }
+@media (max-width: 640px) { .in-callout:nth-of-type(2), .in-callout:nth-of-type(4) { display: none; } }

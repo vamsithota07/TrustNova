@@ -1,0 +1,45 @@
+/* Portfolio page (dark theme). */
+.pf-hero { padding-bottom: 0; }
+.pf-hero-glow { position: absolute; inset: 10% -10% 0; background: radial-gradient(ellipse at 55% 60%, rgba(210,100,62,.45), rgba(181,72,42,.15) 40%, transparent 70%); pointer-events: none; }
+.pf-live { width: 8px; height: 8px; border-radius: 50%; background: #E08A62; box-shadow: 0 0 0 0 rgba(224,138,98,.6); animation: pf-ping 2s infinite; }
+@keyframes pf-ping { 70% { box-shadow: 0 0 0 10px rgba(224,138,98,0); } 100% { box-shadow: 0 0 0 0 rgba(224,138,98,0); } }
+
+.pf-giant { font-family: var(--font-syne), var(--font-space-grotesk), sans-serif; font-weight: 800; text-transform: uppercase; text-align: center;
+  font-size: min(15.5vw, 14rem); line-height: 1.02; letter-spacing: -.06em; white-space: nowrap; margin: 0 -2vw -.12em; padding-top: .02em;
+  background: linear-gradient(180deg, #E08A62 10%, #C8573A 60%, #9A3D22 92%); -webkit-background-clip: text; background-clip: text; color: transparent; user-select: none; }
+
+.pf-founder { position: relative; z-index: 10; width: min(46%, 560px); margin: clamp(-12rem, -13vw, -4rem) auto 0;
+  -webkit-mask-image: linear-gradient(180deg, #000 78%, transparent 100%); mask-image: linear-gradient(180deg, #000 78%, transparent 100%); }
+
+.pf-intro { position: absolute; left: 0; bottom: 7%; }
+.pf-hello { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: clamp(1.4rem, 2.4vw, 2.2rem); color: #F8F5F1; margin-bottom: .4rem; }
+.pf-stats { position: absolute; right: 0; bottom: 7%; width: 230px; }
+
+@media (max-width: 1023px) {
+  .pf-founder { width: 72%; }
+  .pf-intro, .pf-stats { position: relative; left: auto; right: auto; bottom: auto; }
+  .pf-intro { margin-top: -3rem; }
+  .pf-stats { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 2rem 0 3rem; }
+  .pf-stats > div { flex-direction: column; align-items: flex-start; border-bottom: 0; }
+}
+
+.pf-shot { border-radius: 14px; border: 1px solid rgba(248,245,241,.1); background: #171412; }
+
+.pf-steps li:not(:last-child)::before { content: ""; position: absolute; left: calc(1.5rem + 1rem + 17px); top: 38px; bottom: 2px; width: 1px; background: linear-gradient(#D2643E, rgba(210,100,62,.15)); }
+.pf-step-dot { display: inline-flex; flex-shrink: 0; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 50%;
+  border: 1px solid rgba(224,138,98,.5); color: #E08A62; background: rgba(210,100,62,.08); }
+
+.pf-note { background: linear-gradient(160deg, #E08A62, #D2643E 55%, #B5482A); }
+.pf-sign { font-family: "Brush Script MT", "Segoe Script", cursive; font-size: 2.4rem; line-height: 1; color: #171412; }
+
+.pf-strip { scrollbar-width: none; }
+.pf-strip::-webkit-scrollbar { display: none; }
+
+.pf-ic { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(248,245,241,.15); color: #E08A62; }
+
+.pf-laptop { width: 100%; max-width: 460px; margin-left: auto; transform: perspective(1200px) rotateY(-14deg) rotateX(4deg); }
+.pf-laptop-screen { position: relative; overflow: hidden; aspect-ratio: 16 / 10; border-radius: 14px 14px 4px 4px; border: 8px solid #221D1A;
+  background: radial-gradient(ellipse at 80% 50%, rgba(210,100,62,.35), transparent 60%), #0E0C0B; padding: 8% 7%; display: flex; align-items: center; }
+.pf-laptop-base { height: 14px; margin: 0 -6%; border-radius: 0 0 14px 14px; background: linear-gradient(#2A2420, #171412); box-shadow: 0 30px 50px -20px rgba(0,0,0,.9); }
+
+@media (prefers-reduced-motion: reduce) { .pf-live { animation: none; } }

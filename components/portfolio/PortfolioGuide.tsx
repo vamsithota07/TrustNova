@@ -11,9 +11,9 @@ import { industryCards } from "@/lib/industries";
 
 const CASES: Record<string, { client: string; did: string; service: { label: string; href: string } }> = {
   "milletio-global-grain": {
-    client: "Milletio Global Grain is a grain brand selling to customers around the world.",
-    did: "TrustNova supports its digital marketing: campaign creative, social media storytelling and a channel strategy focused on growth, so the brand looks and sounds the same wherever customers meet it.",
-    service: { label: "Digital marketing", href: "/services/digital-marketing-hyderabad" },
+    client: "Milletio Global Grain is a millet food brand selling to customers around the world.",
+    did: "TrustNova designed the brand and runs its online stores on Amazon, Flipkart and Shopify, along with its digital marketing: campaign creative, social media content and a channel strategy focused on growth, so the brand looks and sounds the same wherever customers meet it.",
+    service: { label: "Brand identity", href: "/services/brand-identity-design" },
   },
   vistix: {
     client: "Vistix Engineers is an HVAC and industrial engineering company in Hyderabad.",
